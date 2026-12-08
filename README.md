@@ -49,9 +49,7 @@ These filters help users explore specific sales information interactively.
 - Interactive Dashboard Development
 - Business Data Analysis
 
-## Project Files
-- `Sales_Revenue_Analysis.pbix` – Power BI dashboard file.
-- `Dashboard_Screenshot.png` – Dashboard preview.
+
 
 ## Conclusion
 This project helped me understand how to transform raw sales data into meaningful business insights using Microsoft Power BI. It provides an interactive way to analyze sales performance and profitability.
